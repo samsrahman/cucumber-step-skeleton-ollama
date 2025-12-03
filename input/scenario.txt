@@ -1,0 +1,5 @@
+Open the login page.
+Enter valid username and password.
+Click the login button.
+User should be redirected to the dashboard.
+Dashboard should display the welcome message.
